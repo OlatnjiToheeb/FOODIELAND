@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodieland</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-white text-gray-800 mx-[50px]">
+
+<!-- NAVIGATION -->
+<nav class="flex justify-between items-center py-6 ">
+    <div class="text-2xl font-bold italic">Foodieland.</div>
+    <ul class="hidden md:flex space-x-8 text-sm">
+        <li><a href="home.html" class="hover:text-black">Home</a></li>
+        <li><a href="recipe.html" class="hover:text-black">Recipes</a></li>
+        <li><a href="blog.html" class="hover:text-black">Blog</a></li>
+        <li><a href="contact.html" class="hover:text-black">Contact</a></li>
+        <li><a href="about.html" class="hover:text-black">About us</a></li>
+    </ul>
+    <div class="flex space-x-4 text-lg">
+        <img src="" class="fa-brands fa-facebook-f"></img>
+        <img src="" class="fa-brands fa-twitter"></img>
+        <img src="" class="fa-brands fa-instagram"></img>
+    </div>
+    </nav>
+    <hr>
+
+<!-- PAGE HEADER -->
+<section class=" mx-auto mt-10">
+  <h1 class="text-4xl md:text-5xl font-bold mb-6">Healthy Japanese Fried Rice</h1>
+
+  <div class="flex flex-wrap items-center gap-6 text-sm text-gray-600">
+
+    <div class="flex items-center space-x-3">
+      <img src="https://via.placeholder.com/40" class="w-10 h-10 rounded-full">
+      <div>
+        <p class="font-semibold">John Smith</p>
+        <p class="text-xs">15 March 2022</p>
+      </div>
+    </div>
+
+    <div class="flex items-center space-x-2">
+      <i class="ri-time-line text-lg"></i>
+      <span class="font-medium">Prep Time:</span> 15 Minutes
+    </div>
+
+    <div class="flex items-center space-x-2">
+      <i class="ri-restaurant-line text-lg"></i>
+      <span class="font-medium">Cook Time:</span> 15 Minutes
+    </div>
+
+    <div class="flex items-center space-x-2">
+      <i class="ri-chicken-line text-lg"></i> Chicken
+    </div>
+
+    <div class="ml-auto flex items-center space-x-8">
+      <button class="flex flex-col items-center text-sm">
+        <i class="ri-printer-line text-2xl"></i>
+        <span>Print</span>
+      </button>
+      <button class="flex flex-col items-center text-sm">
+        <i class="ri-share-line text-2xl"></i>
+        <span>Share</span>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- MAIN IMAGE + NUTRITION -->
+<section class=" mx-auto mt-10 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+  <div class="md:col-span-2">
+    <div class="relative">
+      <img src="IMAGES/image 26 (2).png" class="rounded-xl w-full">
+      <button class="absolute inset-0 flex items-center justify-center">
+        <div class="bg-white rounded-full p-4 shadow-md">
+          <i class="ri-play-fill text-3xl"></i>
+        </div>
+      </button>
+    </div>
+  </div>
+
+  <div class="bg-blue-50 rounded-xl p-6 h-auto">
+    <h3 class="font-semibold mb-4 text-lg">Nutrition Information</h3>
+
+    <ul class="space-y-3 text-sm text-gray-700">
+      <li class="flex justify-between">
+        <span>Calories</span> <strong>219.9 kcal</strong>
+      </li>
+      <li class="flex justify-between">
+        <span>Total Fat</span> <strong>10.7 g</strong>
+      </li>
+      <li class="flex justify-between">
+        <span>Protein</span> <strong>7.0 g</strong>
+      </li>
+      <li class="flex justify-between">
+        <span>Carbohydrate</span> <strong>22.3 g</strong>
+      </li>
+      <li class="flex justify-between">
+        <span>Cholesterol</span> <strong>37.4 mg</strong>
+      </li>
+    </ul>
+
+    <p class="text-xs text-gray-500 mt-4 ali">
+      adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    </p>
+  </div>
+
+</section>
+
+<!-- DESCRIPTION -->
+<section class="max-w-4xl mx-auto mt-10 text-gray-600">
+  <p>
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua...
+  </p>
+</section>
+
+<!-- INGREDIENTS + SIDEBAR -->
+<section class=" mx-auto mt-16 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+  <!-- INGREDIENTS LIST -->
+  <div class="md:col-span-2">
+
+    <h2 class="text-2xl font-bold mb-6">Ingredients</h2>
+
+    <!-- Main dish -->
+    <h3 class="font-semibold mb-3">For main dish</h3>
+    <ul class="space-y-4 mb-8">
+      <li class="flex items-center space-x-3">
+        <input type="checkbox" checked class="w-4 h-4">
+        <span>Lorem ipsum dolor sit amet</span>
+      </li>
+      <li class="flex items-center space-x-3">
+        <input type="checkbox" class="w-4 h-4">
+        <span>Lorem ipsum dolor sit amet</span>
+      </li>
+      <li class="flex items-center space-x-3">
+        <input type="checkbox" class="w-4 h-4">
+        <span>Lorem ipsum dolor sit amet</span>
+      </li>
+      <li class="flex items-center space-x-3">
+        <input type="checkbox" class="w-4 h-4">
+        <span>Lorem ipsum dolor sit amet</span>
+      </li>
+    </ul>
+
+    <!-- Sauce -->
+    <h3 class="font-semibold mb-3">For the sauce</h3>
+    <ul class="space-y-4 mb-8">
+      <li class="flex items-center space-x-3">
+        <input type="checkbox" class="w-4 h-4">
+        <span>Lorem ipsum dolor sit amet</span>
+      </li>
+      <li class="flex items-center space-x-3">
+        <input type="checkbox" class="w-4 h-4">
+        <span>Lorem ipsum dolor sit amet</span>
+      </li>
+      <li class="flex items-center space-x-3">
+        <input type="checkbox" class="w-4 h-4">
+        <span>Lorem ipsum dolor sit amet</span>
+      </li>
+    </ul>
+
+  </div>
+
+  <!-- SIDEBAR -->
+  <aside class="space-y-8">
+
+    <!-- Other Recipes -->
+    <div>
+      <h3 class="font-bold text-lg mb-4">Other Recipe</h3>
+
+      <div class="space-y-6">
+
+        <div class="flex items-center space-x-4">
+          <img src="IMAGES/image 26 (4).png" class="w-20 h-20 rounded-xl object-cover">
+          <div class="text-sm">
+            <p class="font-semibold">Chicken Meatball with Creamy Cheese</p>
+            <p class="text-gray-500">By Andreas Paula</p>
+          </div>
+        </div>
+
+        <div class="flex items-center space-x-4">
+          <img src="IMAGES/image 26 (4).png" class="w-20 h-20 rounded-xl">
+          <div class="text-sm">
+            <p class="font-semibold">The Creamiest Creamy Chicken</p>
+            <p class="text-gray-500">By Andreas Paula</p>
+          </div>
+        </div>
+
+        <div class="flex items-center space-x-4">
+          <img src="IMAGES/image 26 (4).png" class="w-20 h-20 rounded-xl">
+          <div class="text-sm">
+            <p class="font-semibold">The Best Easy One Pot Chicken</p>
+            <p class="text-gray-500">By Andreas Paula</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Banner -->
+    <div>
+      <img src="IMAGES/Ads.png" class="rounded-xl w-full">
+    </div>
+
+  </aside>
+
+</section>
+
+<!-- DIRECTIONS -->
+<section class="mx-auto my-16">
+
+  <h2 class="text-2xl font-bold mb-6">Directions</h2>
+
+  <ol class="space-y-12 text-gray-700">
+
+    <li>
+      <h3 class="font-semibold text-lg">1. Lorem ipsum dolor sit amet</h3>
+      <p class="mt-2 mb-6">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit...</p>
+      <img src="IMAGES/Rectangle 23.png" class="rounded-xl">
+    </li>
+
+    <li>
+      <h3 class="font-semibold text-lg">2. Lorem ipsum dolor sit amet</h3>
+      <p class="mt-2">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit...</p>
+    </li>
+
+    <li>
+      <h3 class="font-semibold text-lg">3. Lorem ipsum dolor sit amet</h3>
+      <p class="mt-2">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit...</p>
+    </li>
+
+  </ol>
+
+</section>
+<hr>
+
+<!-- SUBSCRIBE SECTION -->
+<section class="relative overflow-hidden py-20 bg-[#e8f9ff] rounded-3xl mx-6 mt-16">
+<div class="text-center">
+    <h2 class="text-3xl font-bold">Deliciousness to your inbox</h2>
+    <p class="text-gray-600 mt-3 max-w-xl mx-auto text-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim.</p>
+
+
+    <div class="flex justify-self-center-safe bg-white 1-3 p-2 rounded-2xl mt-10">
+        <input type="email" placeholder="Your email address..." class="w-64 p-3 rounded-xl"/>
+        <button class="bg-black text-white px-6 py-3 rounded-xl">Subscribe</button>
+    </div>
+</div>
+<img class="absolute bottom-0 left-0 w-64 pointer-events-none select-none hidden md:block
+" src="IMAGES/kisspng-salad-salad-fresh-food-healthylife-vegetables-vegetarian-5d42e3a7cb8543 1.png">
+<img class="absolute bottom-0 right-0 w-64 pointer-events-none select-none hidden md:block
+" src="IMAGES/Photo.png">
+</section>
+
+<!-- RECOMMENDED RECIPES -->
+<section class=" mx-auto px-4 mt-20">
+  <h2 class="text-center text-2xl font-bold mb-10">You may like these recipes too</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+    <div class="space-y-2">
+      <img src="IMAGES/image 26 (3).png" class="rounded-xl w-full">
+      <h3 class="font-medium">Mixed Tropical Fruit Salad</h3>
+      <p class="text-gray-500 text-sm">30 Minutes • Healthy</p>
+    </div>
+
+    <div class="space-y-2">
+      <img src="IMAGES/image 26 (3).png" class="rounded-xl w-full">
+      <h3 class="font-medium">Big and Juicy Wagyu Beef Burger</h3>
+      <p class="text-gray-500 text-sm">30 Minutes • Western</p>
+    </div>
+
+    <div class="space-y-2">
+      <img src="IMAGES/image 26 (3).png" class="rounded-xl w-full">
+      <h3 class="font-medium">Healthy Japanese Fried Rice with Asparagus</h3>
+      <p class="text-gray-500 text-sm">30 Minutes • Healthy</p>
+    </div>
+
+    <div class="space-y-2">
+      <img src="IMAGES/image 26 (3).png" class="rounded-xl w-full">
+      <h3 class="font-medium">Cauliflower Walnut Vegetarian Taco</h3>
+      <p class="text-gray-500 text-sm">30 Minutes • Eastern</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="mt-24 py-12 border-t text-center text-gray-600">
+  <div class="text-xl font-bold mb-2">Foodieland.</div>
+  <p class="text-sm mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+  <p class="text-xs">© 2020 Flowbase. Powered by Webflow</p>
+
+  <div class="flex justify-center mt-6 space-x-4 text-lg">
+    <i class="ri-facebook-line"></i>
+    <i class="ri-twitter-line"></i>
+    <i class="ri-instagram-line"></i>
+  </div>
+</footer>
+
+</body>
+</html>
